@@ -1,3 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Poetsen+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+
+
+
+
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 80px;
@@ -27,7 +38,7 @@ header {
 
 .navbar {
   background-color: orange;
-  padding: 8px165px;
+  padding: 8px clamp(15px, 10vw, 165px);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -116,9 +127,20 @@ margin: 0 auto;
     margin: 0;
     color: white;
     text-align: center;
-    text-shadow:  2px 2px 4px rgba(0, 0, 0.7);
+    text-shadow:  0px 2px 4px rgba(0, 0, 0, 0.8),
+    0px 4px 12px rgba(0, 0, 0, 0.6);
+
+
+    font-size: clamp(2rem, 5vw, 4.5rem);
   }
 
+  @import url('https://fonts.googleapis.com/css2?family=Poetsen+One&display=swap');
+h1 
+   {
+  font-family: "Poetsen One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
  
  
  
@@ -146,50 +168,127 @@ header {
 }
 
 
-.column-container {
+
+
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+
+
+h2 {
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+p {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+.offense-list {
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.offense-concepts
+{
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.defense-list 
+{
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.rules-list
+{
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+
+
+
+
+
+
+#Rules {
+  padding: 40px;
+}
+
+.rules-container {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 20px;
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 20px;
-  line-height: 1.6;
+  flex-direction: column;
+  gap: 100px;
 }
 
-.column {
-  flex: 1 1 300px;
-  max-width: 450px;
-  text-align: left;
+.rule-block h2 {
+  width: 100%;
+  display: block;
 }
 
-.allstar-image {
-  flex: 1;
-  text-align: center;
+.rule-image {
+  width: 100%;
+  max-width: 500px; /* Caps the size on desktop; adjust as needed */
+  margin: 0 auto;   /* Centers the image container */
 }
 
-.allstar-image img {
-  max-width: 100%;
+.rule-image img {
+  width: 100%;
   height: auto;
+  display: block;
   border-radius: 8px;
 }
 
-.pickupbasketball-image {
-  flex: 1;
-  text-align: center;
+
+.rules-list {
+  font-size: clamp(18px, 2.2vw, 24px);
+  max-width: 850px; 
+  width: 90%;
+  margin: 30px auto;
+  line-height: 1.7;
+  padding-left: 25px; }
+
+  .rules-list li {
+  margin-bottom: 12px;
 }
 
-.pickupbasketball-image img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 8px;
-}
+
+
+
+
+
+
+
+
 
 .offense-image {
   display: block;
   margin-left: auto;
   margin-right: auto;
   width: 50%;
+  max-width: 300px;
 }
 
 .image-gallery {
@@ -222,23 +321,70 @@ header {
   object-position: top;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
 
-h2 {
+
+
+
+
+
+
+
+
+
+
+
+.offense-list {
+  /* Scales smoothly from 18px on mobile up to 24px on desktop */
+  font-size: clamp(18px, 2.2vw, 24px); 
   
-  font-family: "Anton", sans-serif;
-  font-weight: bolder;
-  font-style: normal;
+  /* Gives the text more room to breathe on wider screens */
+  max-width: 850px; 
+  width: 90%;
+  margin: 30px auto;
+  line-height: 1.7;
+  padding-left: 25px;
+}
+
+.offense-list li {
+  /* Adds space between each bullet point so they don't look crammed */
+  margin-bottom: 16px; 
 }
 
 
 
-@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
 
-p {
-  font-family: "Barlow Condensed", sans-serif;
-  font-weight: 100;
-  font-style: normal;
+.offense-concepts { /* Scales smoothly from 18px on mobile up to 24px on desktop */
+  font-size: clamp(18px, 2.2vw, 24px); 
+  
+  /* Gives the text more room to breathe on wider screens */
+  max-width: 850px; 
+  width: 90%;
+  margin: 30px auto;
+  line-height: 1.7;
+  padding-left: 25px;
 }
 
+.offense-concepts li {
+  /* Adds space between each bullet point so they don't look crammed */
+  margin-bottom: 16px; 
+}
+
+
+
+
+.defense-list { /* Scales smoothly from 18px on mobile up to 24px on desktop */
+  font-size: clamp(18px, 2.2vw, 24px); 
+  
+  /* Gives the text more room to breathe on wider screens */
+  max-width: 850px; 
+  width: 90%;
+  margin: 30px auto;
+  line-height: 1.7;
+  padding-left: 25px;
+}
+
+.defense-list li {
+  /* Adds space between each bullet point so they don't look crammed */
+  margin-bottom: 16px; 
+}
